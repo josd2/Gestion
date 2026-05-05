@@ -1,0 +1,10 @@
+# Node.js
+**/node_modules/
+dist/
+.env
+
+# Python/Django
+__pycache__/
+*.py[cod]
+db.sqlite3
+venv/

@@ -1,0 +1,15 @@
+<h2>Trámites</h2>
+
+<input [(ngModel)]="empresaId" placeholder="Empresa ID">
+<input [(ngModel)]="estado" placeholder="Estado">
+<input [(ngModel)]="fecha" type="date">
+<input [(ngModel)]="monto" placeholder="Monto">
+
+<button (click)="create()">Crear</button>
+
+<ul>
+  <li *ngFor="let t of tramites()">
+    {{t.id}} - {{t.estado}} - {{t.monto}}
+    <button (click)="delete(t.id)">Eliminar</button>
+  </li>
+</ul>

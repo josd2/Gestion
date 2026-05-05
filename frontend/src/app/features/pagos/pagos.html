@@ -1,0 +1,12 @@
+<h2>Pagos</h2>
+
+<input [(ngModel)]="tramiteId" placeholder="Trámite ID">
+<input [(ngModel)]="monto" placeholder="Monto">
+
+<button (click)="create()">Registrar Pago</button>
+
+<ul>
+  <li *ngFor="let p of pagos()">
+    {{p.id}} - {{p.monto}}
+  </li>
+</ul>

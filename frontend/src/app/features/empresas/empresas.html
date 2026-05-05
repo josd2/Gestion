@@ -1,0 +1,15 @@
+<h2>Empresas</h2>
+
+<input [(ngModel)]="nombre" placeholder="Nombre empresa">
+<button (click)="create()">Crear</button>
+
+<hr>
+
+<ul>
+  @for (e of empresas(); track e.id) {
+    <li>
+      {{ e.nombre }}
+      <button (click)="delete(e.id)">Eliminar</button>
+    </li>
+  }
+</ul>
